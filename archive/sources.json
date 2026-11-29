@@ -1,0 +1,47 @@
+{
+  "retrieved": "2026-11-29",
+  "files": [
+    {
+      "name": "source/aqueduct-4-0-country-rankings.zip",
+      "url": "https://files.wri.org/aqueduct/aqueduct-4-0-country-rankings.zip",
+      "bytes": 12790153,
+      "sha256": "97d50c4b5ba144523f90a06b95369431d54e0f846b9296b11880ed4d4dbc4ba5"
+    },
+    {
+      "name": "source/aqueduct-40-technical-note.pdf",
+      "url": "https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf",
+      "bytes": 4746842,
+      "sha256": "bb55ea20f39c4272dea87b1089725900ffbf45673709c18cb0dab8d361a97ae5"
+    },
+    {
+      "name": "pages/wri-aqueduct-40-country-rankings.html",
+      "url": "https://www.wri.org/data/aqueduct-40-country-rankings",
+      "bytes": 98946,
+      "sha256": "5dd210c6d5d8f2cb315be067ddf52039734941aa21ab783f0c55cce33e35f3a6"
+    },
+    {
+      "name": "pages/datasets-wri-org-package.json",
+      "url": "https://datasets.wri.org/api/3/action/package_show?id=aqueduct-40-current-and-future-country-rankings",
+      "bytes": 7274,
+      "sha256": "0a4b88e6214213368601fa0342891e638037e5c53b9d277f15effc9c3c3b98d9"
+    },
+    {
+      "name": "pages/data_dictionary_country-rankings.md",
+      "url": "https://raw.githubusercontent.com/wri/Aqueduct40/master/data_dictionary_country-rankings.md",
+      "bytes": 11469,
+      "sha256": "80cff69782f300a4f9ad1275aa013f1231f1d10c8e8e6f062b9d6f5835285669"
+    },
+    {
+      "name": "pages/wri-open-data-commitment.html",
+      "url": "https://www.wri.org/data/open-data-commitment",
+      "bytes": 73526,
+      "sha256": "827e81ee0daeb849ad9809c3030ad1403bc6a7e26e3343471d64f154da40d54e"
+    },
+    {
+      "name": "pages/wri-general-terms-of-use.html",
+      "url": "https://www.wri.org/about/legal/general-terms-use",
+      "bytes": 149746,
+      "sha256": "40752e8076891fdc0e7a6f8f7cc186689d115a58f7349e760a02a743e315ba17"
+    }
+  ]
+}

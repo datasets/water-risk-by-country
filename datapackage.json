@@ -1,0 +1,237 @@
+{
+  "name": "water-risk-by-country",
+  "title": "Water stress, drought and flood risk by country (WRI Aqueduct 4.0 country rankings)",
+  "description": "The World Resources Institute's Aqueduct 4.0 country rankings, released in August 2023: baseline water stress (1979-2019), drought risk and riverine flood risk scores (0-5) and risk categories for 189 countries and territories, weighted by total water demand, by each sector's demand (domestic, industrial, irrigation, livestock) or by population; and projected water stress for 2030, 2050 and 2080 under WRI's optimistic, business-as-usual and pessimistic scenarios for 164 countries. Scores and categories are WRI's own; nothing is recalculated.",
+  "status": "structured",
+  "version": "2023.7.0",
+  "homepage": "https://www.wri.org/data/aqueduct-40-country-rankings",
+  "keywords": [
+    "water stress",
+    "water risk",
+    "drought",
+    "flooding",
+    "climate change",
+    "countries",
+    "Aqueduct",
+    "World Resources Institute"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International (World Resources Institute open data licence). Cite: Kuzma, S., et al. 2023. Aqueduct 4.0: Updated decision-relevant global water risk indicators. Technical Note. Washington, DC: World Resources Institute. doi.org/10.46830/writn.23.00061",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Resources Institute - Aqueduct 4.0 Current and Future Country Rankings (data download)",
+      "path": "https://www.wri.org/data/aqueduct-40-country-rankings"
+    },
+    {
+      "title": "World Resources Institute open data portal - Aqueduct 4.0 Current and Future Country Rankings",
+      "path": "https://datasets.wri.org/datasets/aqueduct-40-current-and-future-country-rankings"
+    },
+    {
+      "title": "Kuzma et al. 2023, Aqueduct 4.0: Updated decision-relevant global water risk indicators (WRI Technical Note)",
+      "path": "https://doi.org/10.46830/writn.23.00061"
+    },
+    {
+      "title": "WRI Aqueduct 4.0 country rankings data dictionary",
+      "path": "https://github.com/wri/Aqueduct40/blob/master/data_dictionary_country-rankings.md"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2023-07-05"
+  },
+  "resources": [
+    {
+      "path": "data/baseline.csv",
+      "name": "baseline",
+      "title": "Baseline water stress, drought risk and riverine flood risk by country",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code, as used by GADM 3.6 (WRI's gid_0)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory name from GADM 3.6 (WRI's name_0). Two names repaired and three filled in: see README."
+          },
+          {
+            "name": "un_region",
+            "type": "string",
+            "description": "UN region, as given by WRI."
+          },
+          {
+            "name": "wb_region",
+            "type": "string",
+            "description": "World Bank region, as given by WRI."
+          },
+          {
+            "name": "indicator",
+            "type": "string",
+            "description": "water_stress (Aqueduct 4.0 baseline water stress, 1979-2019: total water demand as a share of available renewable surface and groundwater supply), drought_risk (Aqueduct 3.0 drought risk, 2000-2014: hazard x exposure x vulnerability) or riverine_flood_risk (Aqueduct 3.0: share of the population expected to be affected by river flooding in an average year).",
+            "constraints": {
+              "enum": [
+                "water_stress",
+                "drought_risk",
+                "riverine_flood_risk"
+              ]
+            }
+          },
+          {
+            "name": "weight",
+            "type": "string",
+            "description": "How sub-basin scores were averaged to the country: by gross water demand of all sectors (total) or of one sector (domestic, industrial, irrigation, livestock), unweighted (none), or by population (riverine flood risk only).",
+            "constraints": {
+              "enum": [
+                "total",
+                "domestic",
+                "industrial",
+                "irrigation",
+                "livestock",
+                "none",
+                "population"
+              ]
+            }
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "description": "WRI's aggregated risk score, 0 (lowest) to 5 (highest): the weighted average of the sub-basin scores inside the country, weighted by the `weight` layer. Empty where WRI has no data.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          {
+            "name": "category",
+            "type": "integer",
+            "description": "WRI's risk category, 0 to 4: the score band (0-1, 1-2, 2-3, 3-4, 4-5). Empty where WRI has no data.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 4
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "WRI's text label for the category, with the raw-value range it stands for (it differs by indicator: see README). Empty where WRI has no data."
+          },
+          {
+            "name": "rank",
+            "type": "number",
+            "description": "WRI's published rank (score_ranked) for this indicator and weight (and year and scenario), 1 = most severe. Ties share the average rank (e.g. 4.5). WRI ranked a slightly larger set of places than this table, so the numbering has gaps; to rank only the rows here, sort by score. Empty where WRI has no data."
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "indicator",
+          "weight"
+        ]
+      }
+    },
+    {
+      "path": "data/future-water-stress.csv",
+      "name": "future-water-stress",
+      "title": "Projected water stress by country, 2030, 2050 and 2080, three scenarios",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code, as used by GADM 3.6 (WRI's gid_0)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory name from GADM 3.6 (WRI's name_0). Two names repaired and three filled in: see README."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Projection year, the centre of a 30-year period: 2030 (2015-2045), 2050 (2035-2065), 2080 (2065-2095).",
+            "constraints": {
+              "enum": [
+                2030,
+                2050,
+                2080
+              ]
+            }
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "optimistic (SSP1 RCP2.6), business_as_usual (SSP3 RCP7.0) or pessimistic (SSP5 RCP8.5), as named by WRI.",
+            "constraints": {
+              "enum": [
+                "optimistic",
+                "business_as_usual",
+                "pessimistic"
+              ]
+            }
+          },
+          {
+            "name": "weight",
+            "type": "string",
+            "description": "How sub-basin scores were averaged to the country: by projected gross water demand of all sectors (total) or of one sector (domestic, industrial, irrigation, livestock), or unweighted (none).",
+            "constraints": {
+              "enum": [
+                "total",
+                "domestic",
+                "industrial",
+                "irrigation",
+                "livestock",
+                "none"
+              ]
+            }
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "description": "WRI's aggregated risk score, 0 (lowest) to 5 (highest): the weighted average of the sub-basin scores inside the country, weighted by the `weight` layer. Empty where WRI has no data.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          {
+            "name": "category",
+            "type": "integer",
+            "description": "WRI's risk category, 0 to 4: the score band (0-1, 1-2, 2-3, 3-4, 4-5). Empty where WRI has no data.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 4
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "WRI's text label for the category, with the raw-value range it stands for (it differs by indicator: see README). Empty where WRI has no data."
+          },
+          {
+            "name": "rank",
+            "type": "number",
+            "description": "WRI's published rank (score_ranked) for this indicator and weight (and year and scenario), 1 = most severe. Ties share the average rank (e.g. 4.5). WRI ranked a slightly larger set of places than this table, so the numbering has gaps; to rank only the rows here, sort by score. Empty where WRI has no data."
+          }
+        ],
+        "primaryKey": [
+          "country_code",
+          "year",
+          "scenario",
+          "weight"
+        ]
+      }
+    }
+  ]
+}

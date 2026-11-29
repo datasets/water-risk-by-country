@@ -1,0 +1,162 @@
+{
+ "help": "https://datasets.wri.org/private-admin/api/3/action/help_show?name=package_show",
+ "success": true,
+ "result": {
+  "approval_status": "approved",
+  "author": null,
+  "author_email": "",
+  "authors": [
+   {
+    "name": "Aqueduct Team",
+    "email": ""
+   }
+  ],
+  "cautions": "<ul><li class=\"list-disc\"><p>This data is condensed from higher resolution basin-level indicators that are also available.</p></li><li class=\"list-disc\"><p>Key elements of Aqueduct, such as overall water risk, cannot be directly measured and therefore are not validated. Aqueduct remains primarily a prioritization tool and should be augmented by local and regional deep dives.</p></li></ul><p></p>",
+  "citation": "Kuzma, S., M.F.P. Bierkens, S. Lakshman, T. Luo, L. Saccoccia, E. H. Sutanudjaja, and R. Van Beek. 2023. “Aqueduct 4.0: Updated decision-relevant global water risk indicators.” Technical Note. Washington, DC: World Resources Institute. Available online at: doi.org/10.46830/writn.23.00061",
+  "creator_user_id": "17daa49a-aa7d-4fea-b856-d3bb9fae7cc8",
+  "draft": false,
+  "featured_dataset": false,
+  "has_chart_views": false,
+  "id": "67e4343d-efa9-4585-a519-b74e12fbfce2",
+  "is_approved": true,
+  "isopen": true,
+  "language": "en",
+  "learn_more": "https://www.wri.org/aqueduct/",
+  "license_id": "cc-by",
+  "license_title": "Creative Commons Attribution",
+  "license_url": "http://www.opendefinition.org/licenses/cc-by",
+  "maintainer": null,
+  "maintainer_email": "",
+  "maintainers": [
+   {
+    "name": "Sam Kuzma",
+    "email": ""
+   }
+  ],
+  "metadata_created": "2026-04-20T17:54:37.425299",
+  "metadata_modified": "2026-09-22T21:08:37.276012",
+  "methodology": "<p>The aggregation methodology is described in the <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.46830/writn.23.00061\">WRI Technical Note for Aqueduct 4.0 indicators</a> under the section \"Country and State Aggregation\".</p>",
+  "name": "aqueduct-40-current-and-future-country-rankings",
+  "notes": "<p>Most water-related decisions are made across political or administrative boundaries, creating a demand for simple and robust water information to support decision making at the administrative level. However, accurately assessing the state of water resources across administrative boundaries is a significant challenge; and simple, comparable, and robust water information to support decision making at that level remains sparse.</p><p>Aqueduct 4.0 provides <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"/datasets/aqueduct-global-maps-40-data\">catchment-level data</a> on baseline and future water risks but this dataset brings it up to the country and provincial levels using a weighted aggregation methodology based on gross water demand. The gross demand data is used to indicate where the human need for water is greatest—it is also where socioeconomic dependency on water is most critical.</p><p>This dataset provides the country and provincial aggregated water risk in tabular form. It includes baseline risks as well as future projections of water risks. The future projections are based on CMIP6 climate projections for 3 scenarios covering 3 milestone years: 2030, 2050, and 2080.</p>",
+  "num_resources": 1,
+  "num_tags": 7,
+  "open_in": "[{\"title\":\"Aqueduct Country Rankings Tool\",\"url\":\"https://aqueduct.wri.org/country-rankings/\"}]",
+  "organization": {
+   "id": "9904135b-b1f3-4fdb-ab86-c25d8d8e99ce",
+   "name": "aqueduct",
+   "title": "Aqueduct",
+   "type": "organization",
+   "description": "WRI's Aqueduct team is part of the Freshwater Program and manages a suite of tools that use open-source, peer reviewed data to map water risks such as floods, droughts and stress. Beyond the tools, the Aqueduct team works one-on-one with companies, governments and research partners through the Aqueduct Alliance to help advance best practices in water resource management and enable sustainable growth in a water-constrained world.",
+   "image_url": "aqueduct-riverine-brazil-osoazh.jpg",
+   "created": "2025-10-27T21:24:26.434769",
+   "is_organization": true,
+   "approval_status": "approved",
+   "state": "active"
+  },
+  "owner_org": "9904135b-b1f3-4fdb-ab86-c25d8d8e99ce",
+  "private": false,
+  "project": "",
+  "rw_dataset": false,
+  "rw_id": "",
+  "short_description": "Complex hydrological data condensed into intuitive indicators of water stress and further aggregated at the country and provincial levels.",
+  "spatial": "null",
+  "spatial_address": "Global",
+  "spatial_type": "global",
+  "state": "active",
+  "technical_notes": "https://doi.org/10.46830/writn.23.00061",
+  "temporal_coverage_end": "2080",
+  "temporal_coverage_start": "2014",
+  "title": "Aqueduct 4.0 Current and Future Country Rankings",
+  "type": "dataset",
+  "update_frequency": "not_planned",
+  "version": null,
+  "visibility_type": "public",
+  "wri_data": true,
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "created": "2026-04-20T17:54:37.428800",
+    "datastore_active": false,
+    "description": "Zipfile (12MB) of MS Excel spreadsheet containing tabular data at country and province level.",
+    "format": "XLS",
+    "hash": "",
+    "id": "589abc06-adae-4d9a-ab69-1a0206a1a608",
+    "last_modified": null,
+    "layer": null,
+    "layerObj": null,
+    "layerObjRaw": null,
+    "metadata_modified": "2026-09-22T21:08:37.281349",
+    "mimetype": null,
+    "mimetype_inner": null,
+    "new": false,
+    "not_downloadable": false,
+    "package_id": "67e4343d-efa9-4585-a519-b74e12fbfce2",
+    "position": 0,
+    "resourceId": "589abc06-adae-4d9a-ab69-1a0206a1a608",
+    "resource_type": null,
+    "size": null,
+    "state": "active",
+    "title": "Aqueduct 4.0 Current and Future Country Rankings",
+    "total_record_count": null,
+    "type": "link",
+    "url": "https://aqueduct.wridata.org/Aqueduct40/aqueduct-4-0-country-rankings.zip",
+    "url_type": "link"
+   }
+  ],
+  "tags": [
+   {
+    "display_name": "Freshwater",
+    "id": "fbfdb860-3f07-4524-b9eb-0b60c3e3c808",
+    "name": "Freshwater",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "Groundwater",
+    "id": "9216b881-d157-42be-aa23-c24602fc2fdb",
+    "name": "Groundwater",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "Hydrology",
+    "id": "17e1ad89-4a77-4405-8abd-6fa4fff1fcc1",
+    "name": "Hydrology",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "Water Availability",
+    "id": "fa0dd2e6-38a4-49ea-9343-90009abaf5c0",
+    "name": "Water Availability",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "Water Quality",
+    "id": "f68c7ff5-c19c-4239-b607-60645c503f7c",
+    "name": "Water Quality",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "Water Risk",
+    "id": "81f2e442-d368-49a6-9f27-ddc2fdbdd66a",
+    "name": "Water Risk",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "Water Stress",
+    "id": "c739c8c8-1431-44a2-8dc8-eb083408ab2b",
+    "name": "Water Stress",
+    "state": "active",
+    "vocabulary_id": null
+   }
+  ],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+ }
+}
