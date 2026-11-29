@@ -1,7 +1,7 @@
 {
   "name": "water-risk-by-country",
   "title": "Water stress, drought and flood risk by country (WRI Aqueduct 4.0 country rankings)",
-  "description": "The World Resources Institute's Aqueduct 4.0 country rankings, released in August 2023: baseline water stress (1979-2019), drought risk and riverine flood risk scores (0-5) and risk categories for 189 countries and territories, weighted by total water demand, by each sector's demand (domestic, industrial, irrigation, livestock) or by population; and projected water stress for 2030, 2050 and 2080 under WRI's optimistic, business-as-usual and pessimistic scenarios for 164 countries. Scores and categories are WRI's own; nothing is recalculated.",
+  "description": "WRI's Aqueduct 4.0 country rankings, released August 2023, as two CSVs. The baseline table contains 192 country/territory codes: 189 have water-stress and drought rows, and 188 have riverine-flood rows. Nonmissing scores cover 164, 138 and 164 countries respectively. Scores run from 0 to 5, with WRI's categories and published ranks. Water stress and drought offer total-demand weighting, four sectoral demand weights (domestic, industrial, irrigation, livestock), and an unweighted option; riverine flood risk uses population weighting. Projected water stress covers 164 countries in 2030, 2050 and 2080 under WRI's optimistic, business-as-usual and pessimistic scenarios. Scores and categories are WRI's own; nothing is recalculated.",
   "status": "structured",
   "version": "2023.7.0",
   "homepage": "https://www.wri.org/data/aqueduct-40-country-rankings",
@@ -77,7 +77,7 @@
           {
             "name": "indicator",
             "type": "string",
-            "description": "water_stress (Aqueduct 4.0 baseline water stress, 1979-2019: total water demand as a share of available renewable surface and groundwater supply), drought_risk (Aqueduct 3.0 drought risk, 2000-2014: hazard x exposure x vulnerability) or riverine_flood_risk (Aqueduct 3.0: share of the population expected to be affected by river flooding in an average year).",
+            "description": "water_stress (Aqueduct 4.0 modelled baseline water stress, targeting 2019 using 1979–2019 inputs: total water demand as a share of available renewable surface and groundwater supply), drought_risk (Aqueduct 3.0 drought risk, 2000-2014: hazard x exposure x vulnerability) or riverine_flood_risk (Aqueduct 3.0: share of the population expected to be affected by river flooding in an average year).",
             "constraints": {
               "enum": [
                 "water_stress",
@@ -123,12 +123,12 @@
           {
             "name": "label",
             "type": "string",
-            "description": "WRI's text label for the category, with the raw-value range it stands for (it differs by indicator: see README). Empty where WRI has no data."
+            "description": "WRI's published category label, preserved unchanged. Riverine-flood label thresholds differ from the table on page 20 of WRI's technical note; see README. Empty where WRI has no data."
           },
           {
             "name": "rank",
             "type": "number",
-            "description": "WRI's published rank (score_ranked) for this indicator and weight (and year and scenario), 1 = most severe. Ties share the average rank (e.g. 4.5). WRI ranked a slightly larger set of places than this table, so the numbering has gaps; to rank only the rows here, sort by score. Empty where WRI has no data."
+            "description": "WRI's published rank for this indicator and weight, with lower ranks indicating greater severity. Some ranks are fractional, identical published scores can have different ranks, and numbering can have gaps. Empty where WRI has no data."
           }
         ],
         "primaryKey": [
@@ -217,12 +217,12 @@
           {
             "name": "label",
             "type": "string",
-            "description": "WRI's text label for the category, with the raw-value range it stands for (it differs by indicator: see README). Empty where WRI has no data."
+            "description": "WRI's published category label, preserved unchanged. Empty where WRI has no data."
           },
           {
             "name": "rank",
             "type": "number",
-            "description": "WRI's published rank (score_ranked) for this indicator and weight (and year and scenario), 1 = most severe. Ties share the average rank (e.g. 4.5). WRI ranked a slightly larger set of places than this table, so the numbering has gaps; to rank only the rows here, sort by score. Empty where WRI has no data."
+            "description": "WRI's published rank for this projection year, scenario and weight, with lower ranks indicating greater severity. Some ranks are fractional, identical published scores can have different ranks, and numbering can have gaps. Empty where WRI has no data."
           }
         ],
         "primaryKey": [
