@@ -1,3 +1,7 @@
+WRI Aqueduct 4.0 country scores and ranks for baseline water stress, drought and riverine flood risk, plus water-stress projections for 2030, 2050 and 2080. Frozen 2023 release; coverage and weighting differ by indicator and scenario.
+
+## Coverage and sources
+
 WRI's Aqueduct 4.0 country rankings, released August 2023, as two CSVs. The baseline table contains 192 country/territory codes: 189 have water-stress and drought rows, and 188 have riverine-flood rows. Nonmissing scores cover 164, 138 and 164 countries respectively. Scores run from 0 to 5, with WRI's categories and published ranks. Water stress and drought offer total-demand weighting, four sectoral demand weights (domestic, industrial, irrigation, livestock), and an unweighted option; riverine flood risk uses population weighting. Projected water stress covers 164 countries in 2030, 2050 and 2080 under WRI's optimistic, business-as-usual and pessimistic scenarios. Source: World Resources Institute (WRI), Aqueduct.
 
 This is a frozen snapshot of Aqueduct 4.0 (WRI's workbook dated 5 July 2023, downloaded on 29 November 2026). WRI's open data portal lists its update frequency as "not planned".

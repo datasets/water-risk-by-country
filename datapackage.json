@@ -1,7 +1,7 @@
 {
   "name": "water-risk-by-country",
-  "title": "Water stress, drought and flood risk by country (WRI Aqueduct 4.0 country rankings)",
-  "description": "WRI's Aqueduct 4.0 country rankings, released August 2023, as two CSVs. The baseline table contains 192 country/territory codes: 189 have water-stress and drought rows, and 188 have riverine-flood rows. Nonmissing scores cover 164, 138 and 164 countries respectively. Scores run from 0 to 5, with WRI's categories and published ranks. Water stress and drought offer total-demand weighting, four sectoral demand weights (domestic, industrial, irrigation, livestock), and an unweighted option; riverine flood risk uses population weighting. Projected water stress covers 164 countries in 2030, 2050 and 2080 under WRI's optimistic, business-as-usual and pessimistic scenarios. Scores and categories are WRI's own; nothing is recalculated.",
+  "title": "Water Stress, Drought and Flood Risk by Country (WRI Aqueduct)",
+  "description": "WRI Aqueduct 4.0 country scores and ranks for baseline water stress, drought and riverine flood risk, plus water-stress projections for 2030, 2050 and 2080. Frozen 2023 release; coverage and weighting differ by indicator and scenario.",
   "status": "structured",
   "version": "2023.7.0",
   "homepage": "https://www.wri.org/data/aqueduct-40-country-rankings",
