@@ -1,4 +1,4 @@
-WRI Aqueduct 4.0 country scores and ranks for baseline water stress, drought and riverine flood risk, plus water-stress projections for 2030, 2050 and 2080. Frozen 2023 release; coverage and weighting differ by indicator and scenario.
+25 countries, from Saudi Arabia to India and Belgium, face extremely high water stress: in their typical river basin, demand takes more than 80% of the renewable supply. Water stress, drought and flood risk scores for about 165 countries, with water-stress projections to 2080, from the World Resources Institute.
 
 ## Coverage and sources
 
