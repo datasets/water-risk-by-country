@@ -1,4 +1,4 @@
-25 countries, from Saudi Arabia to India and Belgium, face extremely high water stress: in their typical river basin, demand takes more than 80% of the renewable supply. Water stress, drought and flood risk scores for about 165 countries, with water-stress projections to 2080, from the World Resources Institute.
+25 countries, from Saudi Arabia to India and Belgium, are in WRI's extremely high water-stress band, a score of 4 to 5 out of 5. Water stress, drought and flood risk scores for about 165 countries, with water-stress projections to 2080, from the World Resources Institute.
 
 ## Coverage and sources
 

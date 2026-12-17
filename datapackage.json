@@ -1,12 +1,12 @@
 {
   "name": "water-risk-by-country",
   "title": "Water Stress, Drought and Flood Risk by Country",
-  "description": "25 countries, from Saudi Arabia to India and Belgium, face extremely high water stress: in their typical river basin, demand takes more than 80% of the renewable supply. Water stress, drought and flood risk scores for about 165 countries, with water-stress projections to 2080, from the World Resources Institute.",
+  "description": "25 countries, from Saudi Arabia to India and Belgium, are in WRI's extremely high water-stress band, a score of 4 to 5 out of 5. Water stress, drought and flood risk scores for about 165 countries, with water-stress projections to 2080, from the World Resources Institute.",
   "views": [
     {
       "name": "extreme-water-stress",
       "title": "16 of the 25 countries with extremely high water stress are in the Middle East and North Africa",
-      "description": "Countries in WRI's 'extremely high' band for baseline water stress (score 4 to 5): in a typical river basin, demand takes more than 80% of the renewable supply. Scores are weighted by where water is used.",
+      "description": "Countries in WRI's 'extremely high' band for baseline water stress (score 4 to 5). Country scores are weighted averages of sub-basin risk scores, weighted by water demand. At sub-basin level, extremely high water stress means demand exceeds 80% of available renewable supply.",
       "resources": [
         "baseline"
       ],
