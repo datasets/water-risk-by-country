@@ -44,7 +44,7 @@
                 "filter": "datum.weight == 'total' && datum.scenario == 'business_as_usual' && isValid(datum.score) && datum.score !== ''"
               },
               {
-                "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+                "calculate": "isDate(datum.year) ? utcyear(+datum.year + 50000000) : toNumber(datum.year)",
                 "as": "yr"
               },
               {
@@ -139,7 +139,7 @@
                 "filter": "datum.weight == 'total' && datum.scenario == 'business_as_usual' && isValid(datum.score) && datum.score !== ''"
               },
               {
-                "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+                "calculate": "isDate(datum.year) ? utcyear(+datum.year + 50000000) : toNumber(datum.year)",
                 "as": "yr"
               },
               {
@@ -232,7 +232,7 @@
                 "filter": "datum.weight == 'total' && datum.scenario == 'business_as_usual' && isValid(datum.score) && datum.score !== ''"
               },
               {
-                "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+                "calculate": "isDate(datum.year) ? utcyear(+datum.year + 50000000) : toNumber(datum.year)",
                 "as": "yr"
               },
               {
@@ -410,7 +410,9 @@
             },
             "legend": {
               "title": null,
-              "orient": "bottom"
+              "orient": "bottom",
+              "labelLimit": 260,
+              "columns": 1
             }
           },
           "tooltip": [
