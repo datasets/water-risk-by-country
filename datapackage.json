@@ -4,6 +4,353 @@
   "description": "25 countries, from Saudi Arabia to India and Belgium, are in WRI's extremely high water-stress band, a score of 4 to 5 out of 5. Water stress, drought and flood risk scores for about 165 countries, with water-stress projections to 2080, from the World Resources Institute.",
   "views": [
     {
+      "name": "crossing-to-extreme",
+      "title": "Syria, Turkey and Senegal are on course for extreme water stress by 2080",
+      "description": "Countries whose water-stress score crosses 4, WRI's \"extremely high\" band, between 2030 (grey) and 2080 (orange) if current trends continue.",
+      "resources": [
+        "future-water-stress"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "layer": [
+          {
+            "data": {
+              "values": [
+                {
+                  "v": 4
+                }
+              ]
+            },
+            "mark": {
+              "type": "rule",
+              "color": "#111827",
+              "strokeDash": [
+                4,
+                4
+              ]
+            },
+            "encoding": {
+              "x": {
+                "field": "v",
+                "type": "quantitative"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.weight == 'total' && datum.scenario == 'business_as_usual' && isValid(datum.score) && datum.score !== ''"
+              },
+              {
+                "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+                "as": "yr"
+              },
+              {
+                "filter": "datum.yr == 2030 || datum.yr == 2080"
+              },
+              {
+                "calculate": "toNumber(datum.score)",
+                "as": "s"
+              },
+              {
+                "calculate": "datum.yr == 2030 ? datum.s : null",
+                "as": "s30"
+              },
+              {
+                "calculate": "datum.yr == 2080 ? datum.s : null",
+                "as": "s80"
+              },
+              {
+                "aggregate": [
+                  {
+                    "op": "max",
+                    "field": "s30",
+                    "as": "a"
+                  },
+                  {
+                    "op": "max",
+                    "field": "s80",
+                    "as": "b"
+                  }
+                ],
+                "groupby": [
+                  "country"
+                ]
+              },
+              {
+                "filter": "datum.a < 4 && datum.b >= 4"
+              }
+            ],
+            "mark": {
+              "type": "rule",
+              "strokeWidth": 4,
+              "color": "#fdba74"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "a",
+                  "op": "min",
+                  "order": "ascending"
+                },
+                "axis": {
+                  "title": null,
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 300
+                }
+              },
+              "x": {
+                "field": "a",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    2.5,
+                    5
+                  ],
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": {
+                  "title": "Water-stress score out of 5",
+                  "titleLimit": 340,
+                  "values": [
+                    3,
+                    4,
+                    5
+                  ],
+                  "grid": false,
+                  "format": "d"
+                }
+              },
+              "x2": {
+                "field": "b"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.weight == 'total' && datum.scenario == 'business_as_usual' && isValid(datum.score) && datum.score !== ''"
+              },
+              {
+                "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+                "as": "yr"
+              },
+              {
+                "filter": "datum.yr == 2030 || datum.yr == 2080"
+              },
+              {
+                "calculate": "toNumber(datum.score)",
+                "as": "s"
+              },
+              {
+                "calculate": "datum.yr == 2030 ? datum.s : null",
+                "as": "s30"
+              },
+              {
+                "calculate": "datum.yr == 2080 ? datum.s : null",
+                "as": "s80"
+              },
+              {
+                "aggregate": [
+                  {
+                    "op": "max",
+                    "field": "s30",
+                    "as": "a"
+                  },
+                  {
+                    "op": "max",
+                    "field": "s80",
+                    "as": "b"
+                  }
+                ],
+                "groupby": [
+                  "country"
+                ]
+              },
+              {
+                "filter": "datum.a < 4 && datum.b >= 4"
+              }
+            ],
+            "mark": {
+              "type": "circle",
+              "size": 130,
+              "color": "#9ca3af",
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "a",
+                  "op": "min",
+                  "order": "ascending"
+                },
+                "axis": {
+                  "title": null,
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 300
+                }
+              },
+              "x": {
+                "field": "a",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    2.5,
+                    5
+                  ],
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": {
+                  "title": "Water-stress score out of 5",
+                  "titleLimit": 340,
+                  "values": [
+                    3,
+                    4,
+                    5
+                  ],
+                  "grid": false,
+                  "format": "d"
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.weight == 'total' && datum.scenario == 'business_as_usual' && isValid(datum.score) && datum.score !== ''"
+              },
+              {
+                "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+                "as": "yr"
+              },
+              {
+                "filter": "datum.yr == 2030 || datum.yr == 2080"
+              },
+              {
+                "calculate": "toNumber(datum.score)",
+                "as": "s"
+              },
+              {
+                "calculate": "datum.yr == 2030 ? datum.s : null",
+                "as": "s30"
+              },
+              {
+                "calculate": "datum.yr == 2080 ? datum.s : null",
+                "as": "s80"
+              },
+              {
+                "aggregate": [
+                  {
+                    "op": "max",
+                    "field": "s30",
+                    "as": "a"
+                  },
+                  {
+                    "op": "max",
+                    "field": "s80",
+                    "as": "b"
+                  }
+                ],
+                "groupby": [
+                  "country"
+                ]
+              },
+              {
+                "filter": "datum.a < 4 && datum.b >= 4"
+              }
+            ],
+            "mark": {
+              "type": "circle",
+              "size": 130,
+              "color": "#f97316",
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "a",
+                  "op": "min",
+                  "order": "ascending"
+                },
+                "axis": {
+                  "title": null,
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 300
+                }
+              },
+              "x": {
+                "field": "b",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    2.5,
+                    5
+                  ],
+                  "nice": false,
+                  "zero": false
+                },
+                "axis": {
+                  "title": "Water-stress score out of 5",
+                  "titleLimit": 340,
+                  "values": [
+                    3,
+                    4,
+                    5
+                  ],
+                  "grid": false,
+                  "format": "d"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "a",
+                  "type": "quantitative",
+                  "format": ".1f",
+                  "title": "2030"
+                },
+                {
+                  "field": "b",
+                  "type": "quantitative",
+                  "format": ".1f",
+                  "title": "2080"
+                }
+              ]
+            }
+          }
+        ],
+        "config": {
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12
+          },
+          "view": {
+            "stroke": null
+          }
+        }
+      }
+    },
+    {
       "name": "extreme-water-stress",
       "title": "16 of the 25 countries with extremely high water stress are in the Middle East and North Africa",
       "description": "Countries in WRI's 'extremely high' band for baseline water stress (score 4 to 5). Country scores are weighted averages of sub-basin risk scores, weighted by water demand. At sub-basin level, extremely high water stress means demand exceeds 80% of available renewable supply.",
